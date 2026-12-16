@@ -1,0 +1,2 @@
+-Tener net 10 instalado en la laptop
+-Descomentar la primera línea del script sql para ejecutarla, luego comentarla nuevamente, y ejecutar el resto del script
