@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../BodegaMantenimientoApplication/BodegaMantenimientoApplication.csproj" />
+  <Project Path="../BodegaMantenimientoDomain/BodegaMantenimientoDomain.csproj" />
+  <Project Path="../BodegaMantenimientoInfrastructure/BodegaMantenimientoInfrastructure.csproj" />
+  <Project Path="BodegaMantenimientoApi.csproj" />
+</Solution>

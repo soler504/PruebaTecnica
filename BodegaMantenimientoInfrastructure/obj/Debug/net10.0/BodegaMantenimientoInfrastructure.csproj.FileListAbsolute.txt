@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\bin\Debug\net10.0\BodegaMantenimientoInfrastructure.deps.json
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\bin\Debug\net10.0\BodegaMantenimientoInfrastructure.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\bin\Debug\net10.0\BodegaMantenimientoInfrastructure.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.AssemblyInfo.cs
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\refint\BodegaMantenimientoInfrastructure.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\ref\BodegaMantenimientoInfrastructure.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMa.F5CE298A.Up2Date
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\obj\Debug\net10.0\BodegaMantenimientoInfrastructure.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\bin\Debug\net10.0\BodegaMantenimientoDomain.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoInfrastructure\bin\Debug\net10.0\BodegaMantenimientoDomain.pdb

@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\services\\estadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:services\\estadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\shared\\routeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:shared\\routeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\inciso_3\\formconexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:inciso_3\\formconexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\inciso_1\\formpersistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:inciso_1\\formpersistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\inciso_1\\formpersistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:inciso_1\\formpersistenciadatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\inciso_4\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:inciso_4\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapp\\inciso_4\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79ECC7A8-1CFA-47B1-A77D-AC4764E8D597}|BodegaMantenimientoApp.csproj|solutionrelative:inciso_4\\formreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RouteEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Shared\\RouteEndpoints.cs",
+              "RelativeDocumentMoniker": "Shared\\RouteEndpoints.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Shared\\RouteEndpoints.cs",
+              "RelativeToolTip": "Shared\\RouteEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:06:44.355Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstadoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Services\\EstadoService.cs",
+              "RelativeDocumentMoniker": "Services\\EstadoService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Services\\EstadoService.cs",
+              "RelativeToolTip": "Services\\EstadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:06:35.509Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Services\\RequestService.cs",
+              "RelativeDocumentMoniker": "Services\\RequestService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Services\\RequestService.cs",
+              "RelativeToolTip": "Services\\RequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:06:25.697Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormConexionDb.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_3\\FormConexionDb.cs",
+              "RelativeDocumentMoniker": "Inciso_3\\FormConexionDb.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_3\\FormConexionDb.cs [Design]",
+              "RelativeToolTip": "Inciso_3\\FormConexionDb.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T22:01:47.887Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormPersistenciaDatos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_1\\FormPersistenciaDatos.cs",
+              "RelativeDocumentMoniker": "Inciso_1\\FormPersistenciaDatos.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_1\\FormPersistenciaDatos.cs",
+              "RelativeToolTip": "Inciso_1\\FormPersistenciaDatos.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAArwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T21:39:35.263Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPersistenciaDatos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_1\\FormPersistenciaDatos.cs",
+              "RelativeDocumentMoniker": "Inciso_1\\FormPersistenciaDatos.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_1\\FormPersistenciaDatos.cs [Design]",
+              "RelativeToolTip": "Inciso_1\\FormPersistenciaDatos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T21:39:27.628Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormReporte.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_4\\FormReporte.cs",
+              "RelativeDocumentMoniker": "Inciso_4\\FormReporte.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_4\\FormReporte.cs",
+              "RelativeToolTip": "Inciso_4\\FormReporte.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAIwBYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T21:36:31.07Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormReporte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_4\\FormReporte.cs",
+              "RelativeDocumentMoniker": "Inciso_4\\FormReporte.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApp\\Inciso_4\\FormReporte.cs [Design]",
+              "RelativeToolTip": "Inciso_4\\FormReporte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T21:35:20.789Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

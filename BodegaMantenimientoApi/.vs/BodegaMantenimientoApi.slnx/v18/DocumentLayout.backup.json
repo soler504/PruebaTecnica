@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapi\\controllers\\estadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|solutionrelative:controllers\\estadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\interfacesservices\\iestadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapi\\controllers\\herramientascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|solutionrelative:controllers\\herramientascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\services\\estadoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\services\\herramientaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\messages\\herramientamessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\messages\\estadomessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{444B3CA1-0496-CF7C-9433-7458CBCE2AE6}|..\\BodegaMantenimientoDomain\\BodegaMantenimientoDomain.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientodomain\\repositoriesinterfaces\\iestadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54A96534-6089-F756-E7C7-54C65993EDCA}|..\\BodegaMantenimientoInfrastructure\\BodegaMantenimientoInfrastructure.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoinfrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54A96534-6089-F756-E7C7-54C65993EDCA}|..\\BodegaMantenimientoInfrastructure\\BodegaMantenimientoInfrastructure.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoinfrastructure\\persistence\\repositories\\estadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54A96534-6089-F756-E7C7-54C65993EDCA}|..\\BodegaMantenimientoInfrastructure\\BodegaMantenimientoInfrastructure.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoinfrastructure\\persistence\\repositories\\herramientarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54A96534-6089-F756-E7C7-54C65993EDCA}|..\\BodegaMantenimientoInfrastructure\\BodegaMantenimientoInfrastructure.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoinfrastructure\\persistence\\repositories\\prestamorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\services\\prestamoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapi\\controllers\\prestamocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875083C8-3B2C-DF88-AE5A-EE917E9ABB3D}|BodegaMantenimientoApi.csproj|solutionrelative:controllers\\prestamocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\interfacesservices\\iprestamoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09DA320-DB31-7640-7B08-946A7B974A40}|..\\BodegaMantenimientoApplication\\BodegaMantenimientoApplication.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientoapplication\\messages\\prestamomessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{444B3CA1-0496-CF7C-9433-7458CBCE2AE6}|..\\BodegaMantenimientoDomain\\BodegaMantenimientoDomain.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientodomain\\repositoriesinterfaces\\iprestamorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{444B3CA1-0496-CF7C-9433-7458CBCE2AE6}|..\\BodegaMantenimientoDomain\\BodegaMantenimientoDomain.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientodomain\\enum\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{444B3CA1-0496-CF7C-9433-7458CBCE2AE6}|..\\BodegaMantenimientoDomain\\BodegaMantenimientoDomain.csproj|c:\\users\\pc\\desktop\\pruebatecnica\\bodegamantenimientodomain\\dtos\\prestamodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PrestamoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\PrestamoRepository.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\PrestamoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\PrestamoRepository.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\PrestamoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:47:12.59Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstadoController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\EstadoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EstadoController.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\EstadoController.cs",
+              "RelativeToolTip": "Controllers\\EstadoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:18:29.129Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEstadoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\InterfacesServices\\IEstadoService.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\InterfacesServices\\IEstadoService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\InterfacesServices\\IEstadoService.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\InterfacesServices\\IEstadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:15:22.149Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EstadoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\EstadoService.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Services\\EstadoService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\EstadoService.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Services\\EstadoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:15:08.295Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HerramientaMessages.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\HerramientaMessages.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Messages\\HerramientaMessages.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\HerramientaMessages.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Messages\\HerramientaMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:09:58.26Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HerramientaService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\HerramientaService.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Services\\HerramientaService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\HerramientaService.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Services\\HerramientaService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:49:01.129Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HerramientasController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\HerramientasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HerramientasController.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\HerramientasController.cs",
+              "RelativeToolTip": "Controllers\\HerramientasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:11:37.208Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EstadoMessages.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\EstadoMessages.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Messages\\EstadoMessages.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\EstadoMessages.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Messages\\EstadoMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:16:55.216Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\DependencyInjection.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:10:52.845Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEstadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IEstadoRepository.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IEstadoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IEstadoRepository.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IEstadoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:13:40.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoInfrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoInfrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:48:04.795Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EstadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\EstadoRepository.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\EstadoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\EstadoRepository.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\EstadoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:13:18.397Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HerramientaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\HerramientaRepository.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\HerramientaRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\HerramientaRepository.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoInfrastructure\\Persistence\\Repositories\\HerramientaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:48:24.015Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PrestamoController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\PrestamoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PrestamoController.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApi\\Controllers\\PrestamoController.cs",
+              "RelativeToolTip": "Controllers\\PrestamoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:11:33.213Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPrestamoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\InterfacesServices\\IPrestamoService.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\InterfacesServices\\IPrestamoService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\InterfacesServices\\IPrestamoService.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\InterfacesServices\\IPrestamoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:07:23.618Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PrestamoService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\PrestamoService.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Services\\PrestamoService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Services\\PrestamoService.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Services\\PrestamoService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIAwwBEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:07:09.364Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PrestamoMessages.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\PrestamoMessages.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoApplication\\Messages\\PrestamoMessages.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoApplication\\Messages\\PrestamoMessages.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoApplication\\Messages\\PrestamoMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:09:55.464Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\Enum\\Estado.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoDomain\\Enum\\Estado.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\Enum\\Estado.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoDomain\\Enum\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:55:30.009Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PrestamoDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\Dtos\\PrestamoDto.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoDomain\\Dtos\\PrestamoDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\Dtos\\PrestamoDto.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoDomain\\Dtos\\PrestamoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:49:58.344Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPrestamoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IPrestamoRepository.cs",
+              "RelativeDocumentMoniker": "..\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IPrestamoRepository.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\PruebaTecnica\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IPrestamoRepository.cs",
+              "RelativeToolTip": "..\\BodegaMantenimientoDomain\\RepositoriesInterfaces\\IPrestamoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T19:47:42.655Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

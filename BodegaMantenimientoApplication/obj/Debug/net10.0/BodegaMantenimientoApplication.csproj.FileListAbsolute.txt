@@ -1,0 +1,17 @@
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoApplication.deps.json
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoApplication.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoApplication.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.AssemblyInfo.cs
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\refint\BodegaMantenimientoApplication.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\ref\BodegaMantenimientoApplication.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMa.18B91E4E.Up2Date
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoDomain.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoInfrastructure.dll
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoInfrastructure.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\bin\Debug\net10.0\BodegaMantenimientoDomain.pdb
+C:\Users\PC\Desktop\PruebaTecnica\BodegaMantenimientoApplication\obj\Debug\net10.0\BodegaMantenimientoApplication.csproj.AssemblyReference.cache

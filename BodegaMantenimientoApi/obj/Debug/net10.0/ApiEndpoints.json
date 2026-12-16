@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "BodegaMantenimientoApi.Controllers.EstadoController",
+    "Method": "ObtenerEstados",
+    "RelativePath": "api/Estado/ObtenerEstados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BodegaMantenimientoApi.Controllers.HerramientasController",
+    "Method": "ObtenerHerramientas",
+    "RelativePath": "api/Herramientas/ObtenerHerramientas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BodegaMantenimientoApi.Controllers.PrestamoController",
+    "Method": "GuardarPrestamoHerramienta",
+    "RelativePath": "api/Prestamo/GuardarPrestamoHerramienta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "prestamo",
+        "Type": "BodegaMantenimientoDomain.Dtos.PrestamoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BodegaMantenimientoApi.Controllers.TecnicoController",
+    "Method": "ObtenerTecnicos",
+    "RelativePath": "api/Tecnico/ObtenerTecnicos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
